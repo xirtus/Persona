@@ -11,23 +11,17 @@ Persona starts with the workflows that make [Humanoit](https://github.com/azakha
 
 ## Visual previews
 
-*In-engine work-in-progress renders from the original Persona library — not reference-character captures.*
+*Humanoit skin-and-eyes looks on the Tripo cast.*
 
-![Dario, Ellis and Malik — three Persona face-library identities rendered in the Rust renderer](assets/super-persona/identities.png)
+![Lean Athletic Woman, Bodybuilder Woman and Pregnant Woman — original Tripo shape beside the Humanoit skin-and-eyes look](assets/super-persona/humanoit-tripo-skin-looks.png)
 
-*Dario, Ellis and Malik — three Persona face-library identities rendered in the Rust renderer.*
+*Lean Athletic Woman, Bodybuilder Woman and Pregnant Woman — original Tripo shape beside the Humanoit skin-and-eyes look.*
 
-<p align="center">
-  <img src="assets/super-persona/expressions.png" alt="Three identities across neutral, blink, smile and jaw-open expression studies" width="900">
-</p>
+![Freckled Woman and Runway Woman — Humanoit skin preview](assets/super-persona/humanoit-tripo-skin-detail.png)
 
-*Expression studies for the three identities: neutral, blink, smile and jaw-open.*
+*Freckled Woman and Runway Woman — the newer Humanoit skin preview.*
 
-<p align="center">
-  <img src="assets/super-persona/body-preview.png" alt="Early derived MHR Full Body Starter preview with a procedural synthetic skin tile" width="460">
-</p>
-
-*Early derived body preview: the MHR Full Body Starter evaluated by the Rust body-control system, shown with the procedural synthetic-skin tile. This is a preview, not the final skin look.*
+These are validation looks, not shipping assets. Source terms remain with the local Tripo/Humanoit study.
 
 ## The studio
 

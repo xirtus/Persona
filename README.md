@@ -9,6 +9,26 @@ Build a character from an editable human base, a drawing or scan, a Humanoit pro
 
 Persona starts with the workflows that make [Humanoit](https://github.com/azakhary/humanoit) useful and aims for the character fidelity and animation depth of [MetaHuman](https://www.metahuman.com/). This repository is the home of the standalone rewrite. Working prototypes live in Foreplay's Persona Studio. The standalone app and end-to-end feature parity are in development.
 
+## Visual previews
+
+*In-engine work-in-progress renders from the original Persona library — not reference-character captures.*
+
+![Dario, Ellis and Malik — three Persona face-library identities rendered in the Rust renderer](assets/super-persona/identities.png)
+
+*Dario, Ellis and Malik — three Persona face-library identities rendered in the Rust renderer.*
+
+<p align="center">
+  <img src="assets/super-persona/expressions.png" alt="Three identities across neutral, blink, smile and jaw-open expression studies" width="900">
+</p>
+
+*Expression studies for the three identities: neutral, blink, smile and jaw-open.*
+
+<p align="center">
+  <img src="assets/super-persona/body-preview.png" alt="Early derived MHR Full Body Starter preview with a procedural synthetic skin tile" width="460">
+</p>
+
+*Early derived body preview: the MHR Full Body Starter evaluated by the Rust body-control system, shown with the procedural synthetic-skin tile. This is a preview, not the final skin look.*
+
 ## The studio
 
 | Workspace | What you can build |

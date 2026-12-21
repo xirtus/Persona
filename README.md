@@ -1,4 +1,7 @@
-# Persona
+# Super Persona
+
+> **Current status — Super Persona (December 2026).** Super Persona is the name of the pure-Rust standalone rewrite this repository describes. The working implementation is currently developed in the Foreplay checkout (`crates/foreplay-persona`, `crates/super-persona`, and the Editor/Render/Player/Harness integrations). This repository remains the public project page until the standalone source tree is moved here. Revisions, body controls and cross-app paths are working; visual parity, the complete authoring surface and GPL release clearance are still in progress. This is not yet a full MetaHuman replacement.
+
 
 **A native Rust studio for creating, studying, and animating digital humans.**
 

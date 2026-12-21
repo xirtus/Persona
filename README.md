@@ -11,12 +11,6 @@ Persona starts with the workflows that make [Humanoit](https://github.com/azakha
 
 ## Visual previews
 
-*Humanoit skin-and-eyes looks on the Tripo cast.*
-
-![Lean Athletic Woman, Bodybuilder Woman and Pregnant Woman — original Tripo shape beside the Humanoit skin-and-eyes look](assets/super-persona/humanoit-tripo-skin-looks.png)
-
-*Lean Athletic Woman, Bodybuilder Woman and Pregnant Woman — original Tripo shape beside the Humanoit skin-and-eyes look.*
-
 ![Freckled Woman and Runway Woman — Humanoit skin preview](assets/super-persona/humanoit-tripo-skin-detail.png)
 
 *Freckled Woman and Runway Woman — the newer Humanoit skin preview.*

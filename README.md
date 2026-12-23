@@ -1,6 +1,8 @@
 # Super Persona
 
 > **Current status — Super Persona (December 2026).** Super Persona is the name of the pure-Rust standalone rewrite this repository describes. The working implementation is currently developed in the Foreplay checkout (`crates/foreplay-persona`, `crates/super-persona`, and the Editor/Render/Player/Harness integrations). This repository remains the public project page until the standalone source tree is moved here. Revisions, body controls and cross-app paths are working; visual parity, the complete authoring surface and GPL release clearance are still in progress. This is not yet a full MetaHuman replacement.
+>
+> **Companion runtime repository:** standalone GPL-3.0 code for `foreplay-people`, `foreplay-anatomy`, `foreplay-motion`, and `genny-tissue` lives at [xirtus/genny](https://github.com/xirtus/genny) (the `foreplay-physiology` sync there is queued next).
 
 
 **A native Rust studio for creating, studying, and animating digital humans.**
@@ -55,6 +57,15 @@ flowchart LR
 The Rust character core owns geometry and rig evaluation, authoring commands, undo, asset references, and deterministic cooked data. Persona, Polymour, and Foreplay share a versioned character schema and one published revision per instance. Source assets remain immutable and edits are expressed as parameters, attachments, or deltas against known geometry.
 
 On **SexOS**, use Silk for windows and studio surfaces, typed XIPC messages across protection domains, and revocable capability handles for shared geometry, textures, and GPU resources. Pass mesh revisions and handles between Persona, Polymour, and Foreplay. Native file access and service capabilities belong in the platform adapter. On **macOS, Windows, and Linux**, provide the same document behavior through the host windowing, filesystem and wgpu backends. On **the web**, use WebGPU and portable cooked assets, with explicit fallbacks for native solvers and DCC tools. Each backend needs measured conformance and performance receipts. [SexOS native architecture](https://sexos.dev/) · [Foreplay](https://github.com/xirtus/Foreplay)
+
+## Recent engine milestones (December 21–23, 2026)
+
+Landed on [Foreplay](https://github.com/xirtus/Foreplay) `master`:
+
+- **Whole-body physiology (`foreplay-physiology`, GPL-3.0-only, `#417`, `#424`, `#426`):** closed-loop circulation, blood gases, breathing, and three-compartment muscle fatigue checked against published measurements ([docs/people/physiology.md](https://github.com/xirtus/Foreplay/blob/master/docs/people/physiology.md)). `LivingBody` bridges the model both ways to `foreplay-skin`'s `Vitals` (including sweat draining blood volume). With the `people` feature, `FlexingBody` drives `Jiggle` tension through `MuscleRig`, so tensed flesh swings less and tired flesh swings more while fat stays unaffected.
+- **Muscle rig holds and exercise loads (`#429`):** added hip flexors (18 muscle groups), floor-pushing hand loads (push-ups), seated/lying loads, bracing along the floor, locked straight knees and elbows, and the elbow triceps lever ([docs/people/inner-body.md](https://github.com/xirtus/Foreplay/blob/master/docs/people/inner-body.md)). Tested across curls, push-ups, sit-ups, and five yoga holds; the guide notes where static-load assumptions still over-estimate endurance.
+- **Two-person interactions (`#432`):** procedural wave, handshake, hug, hold hands, talk, and argue (`foreplay_motion::duo`, `foreplay_people::together`), fitting palms onto skin across differing builds without clips.
+- **Wardrobe and robe stability (`#397`, `#403`, `#406`, `#445`):** live-moving sewn clothes via `Ready`, occasion-based wardrobe slots with saved choices, gentle swimwear hem pressing, and robe hem clamping that clears downward velocity when ground rises (`crates/foreplay-persona/src/robe.rs` in `#445`).
 
 ## Quality gates
 
